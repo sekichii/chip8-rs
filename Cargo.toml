@@ -1,0 +1,15 @@
+[package]
+name = "chip8-rs"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["Shina"]
+description = "A CHIP-8 emulator written in Rust."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+flager = "0.0.9"
+minifb = "0.28.0"
+rand = "0.10.2"
+rodio = "0.22.2"
